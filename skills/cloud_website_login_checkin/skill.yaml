@@ -1,0 +1,8 @@
+name: "cloud_website_login_checkin"
+title: "Cloud Website Login and Check-in"
+description: "Set up a website login in the cloud browser for a recurring check-in or account task without password guessing, repeated secure card cycles or browser takeover loops."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

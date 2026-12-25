@@ -1,0 +1,11 @@
+name: "connector_signed_key_auth"
+title: "Connector Signed Key Auth"
+description: "Check whether a provider API key must be signed into a JWT or similar token before registering it as a raw key, and diagnose a 401 without blaming the user's copying."
+category: "Work and knowledge"
+include_in_prompt: false
+amends:
+  skill: custom_connector_setup
+  reviewed_revision: b0c54815a340a99e8eb59eaa7b5133f94ca28272199f4d0e9cffa5186e068fa7
+skill_improvement:
+  managed: true
+  status: active

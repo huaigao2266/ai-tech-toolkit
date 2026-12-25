@@ -1,0 +1,8 @@
+name: "short_video_production"
+title: "Short Video Production"
+description: "Produce a short generated or animated video with checked motion, continuity and render feasibility, for requests to make, extend or revise a video or animation short."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

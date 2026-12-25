@@ -1,0 +1,8 @@
+name: "industrial_material_flow_config"
+title: "Industrial Material Flow Configuration"
+description: "Derive AGV or warehouse task types and a configuration table from a technical protocol, reconciling the document against site reality and checking every storage zone for missing inbound, call and return routes."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

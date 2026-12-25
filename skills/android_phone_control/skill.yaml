@@ -1,0 +1,8 @@
+name: "android_phone_control"
+title: "Android Phone Control"
+description: "Operate the user's Android phone through an approved on-phone agent and Shizuku style bridge, with screenshot-checked steps, verified stops and safe handling of scheduled phone tasks."
+category: "Learning and customization"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

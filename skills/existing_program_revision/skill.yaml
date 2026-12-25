@@ -1,0 +1,8 @@
+name: "existing_program_revision"
+title: "Existing Program Revision"
+description: "Revise or rewrite the user's existing program or tool interface with only the changes they named, keeping the old layout and behavior, and self-test the delivered build the way they will run it."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

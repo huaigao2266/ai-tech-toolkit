@@ -1,0 +1,8 @@
+name: "authorized_src_hunting"
+title: "Authorized SRC Hunting"
+description: "Run an authorized bug bounty or SRC hunt in the right order, checking account eligibility and asset scope before screening targets, validating minimally with the user's own accounts, and drafting only reports the user has reproduced."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
